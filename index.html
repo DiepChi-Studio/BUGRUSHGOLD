@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Privacy Policy - BUGRUSH GOLD</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+      padding: 20px;
+      max-width: 800px;
+      margin: auto;
+      background: #f9f9f9;
+    }
+    h1 {
+      text-align: center;
+      color: #333;
+    }
+    .lang-buttons {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+    button {
+      padding: 8px 16px;
+      margin: 5px;
+      border: none;
+      border-radius: 5px;
+      background: #4CAF50;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover {
+      background: #45a049;
+    }
+    .content {
+      display: none;
+      background: #fff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    }
+    .active {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>BUGRUSH GOLD - Privacy Policy</h1>
+
+  <div class="lang-buttons">
+    <button onclick="showContent('en')">English</button>
+    <button onclick="showContent('vi')">Tiếng Việt</button>
+  </div>
+
+  <!-- English Content -->
+  <div id="en" class="content active">
+    <h2>Privacy Policy</h2>
+    <p><strong>1. Introduction</strong><br>
+    We respect your privacy. This policy explains how our application handles user data.</p>
+
+    <p><strong>2. Data Collection</strong><br>
+    This app does not collect any personal data from users.</p>
+
+    <p><strong>3. In-App Purchases (IAP)</strong><br>
+    All transactions are handled securely by Google. We do not store or process any payment information.</p>
+
+    <p><strong>4. Children</strong><br>
+    This app is not directed to children under 13. Children under 13 must use the app under adult supervision.</p>
+
+    <p><strong>5. Contact</strong><br>
+    For any questions, please contact us at: <b>lediepchict2025@gmail.com</b></p>
+  </div>
+
+  <!-- Vietnamese Content -->
+  <div id="vi" class="content">
+    <h2>Chính sách quyền riêng tư</h2>
+    <p><strong>1. Giới thiệu</strong><br>
+    Chúng tôi tôn trọng quyền riêng tư của bạn. Chính sách này giải thích cách ứng dụng xử lý dữ liệu của người dùng.</p>
+
+    <p><strong>2. Thu thập dữ liệu</strong><br>
+    Ứng dụng này không thu thập bất kỳ dữ liệu cá nhân nào từ người dùng.</p>
+
+    <p><strong>3. Mua hàng trong ứng dụng (IAP)</strong><br>
+    Mọi giao dịch đều do Google xử lý an toàn. Chúng tôi không lưu trữ hoặc xử lý thông tin thanh toán.</p>
+
+    <p><strong>4. Trẻ em</strong><br>
+    Ứng dụng không hướng đến người dùng dưới 13 tuổi. Trẻ em dưới 13 tuổi phải sử dụng ứng dụng dưới sự giám sát của người lớn.</p>
+
+    <p><strong>5. Liên hệ</strong><br>
+    Nếu bạn có bất kỳ câu hỏi nào, vui lòng liên hệ: <b>lediepchict2025@gmail.com</b></p>
+  </div>
+
+  <script>
+    function showContent(lang) {
+      document.querySelectorAll('.content').forEach(div => {
+        div.classList.remove('active');
+      });
+      document.getElementById(lang).classList.add('active');
+    }
+  </script>
+
+</body>
+</html>
